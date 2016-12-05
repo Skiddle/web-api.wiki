@@ -16,6 +16,8 @@ The API is open to any language capable of formatting and calling the above URL 
 
 ##Endpoints
 
+Find out information relating to specific API endpoints
+
 1. [Events](Events-API)
 2. [Venues](Venues-API)
 3. [Artists](Artists-API)
