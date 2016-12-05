@@ -1,5 +1,5 @@
-# Skiddle Events Web API
-The Skiddle Events API has been developed to follow RESTful principles where possible (and not overly complicated). The aim has been to create an API which is simple and intuitive to use rather than following strict policies to the letter.
+# SkiddleWeb API
+The Skiddle API has been developed to follow RESTful principles where possible (and not overly complicated). The aim has been to create an API which is simple and intuitive to use rather than following strict policies to the letter.
 
 ---
 
