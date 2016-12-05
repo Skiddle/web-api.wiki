@@ -1,0 +1,6 @@
+1. [Getting Started](Getting-Started)
+2. [Authentication](Authentication)
+3. [Using the API to retrieve data](Using-the-API-to-Retrieve-Data)
+    1. [Events](Events-API)
+    2. [Venues](Venues-API)
+    3. [Artists](Artists-API)
