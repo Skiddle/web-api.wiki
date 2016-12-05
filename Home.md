@@ -3,7 +3,7 @@ The Skiddle Events API has been developed to follow RESTful principles where pos
 
 ---
 
-1. Getting Started
+1. [Getting Started](Getting-Started)
 2. Authentication
 3. Endpoints
     1. Events
