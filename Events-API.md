@@ -2,7 +2,7 @@ Events search endpoint: **http://www.skiddle.com/api/v1/events/search/** (method
 
 > An example of a valid URL (returning gigs near Manchester City Centre) would be: http://www.skiddle.com/api/v1/events/search/?api_key=abcdefghijklmnop&latitude=53.4839&longitude=-2.2446&radius=5&eventcode=LIVE&order=distance&description=1
 
-Event details endpoint: **http://www.skiddle.com/api/v1/events/search/12345/** (method: GET) Gets information for a single event.
+Event details endpoint: **http://www.skiddle.com/api/v1/events/12345/** (method: GET) Gets information for a single event.
 
 ### Event search parameters
 
